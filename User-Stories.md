@@ -2,7 +2,7 @@
 
  ### I want to be given an overview of the site and its features.
  > So that I know if I want to join the site and either start my own topic, or answer someone elses.
-
+  * Visitors will see a non interactable demo version of the round robin.
 
  ### I want to be able to sign up for an account.
  > So that I am able to join the site and interact with its features.
@@ -23,6 +23,9 @@
 
  ### I want to be able to see a 'leaderboard' style chart.
  > So that I can know who the best topic responders have been, and where I place among them.
+
+ ### I want to be able to customize my profile a little bit.
+ > So I can show of my individuality.
  
 
 ## As a Topic Starter
@@ -43,3 +46,12 @@
  > So that others can view them and perhaps find some encouragement within.
 
 ## As a Topic Responder
+
+ ### I want to be able to terminate the conversation at my discretion.
+ > So that I have peace of mind that I can disconnect from toxic personalities or overly negative persons.
+
+ ### I want to be able to accrue some karma-like points called Kudos. 
+ > So that I have positive reinforcement on remaining positive and helping others with their issues.
+
+ ### I want to receive trophy-like rewards called Stickers.
+ > So that I can show them off on my profile, and change my own profile picture to one of them.
