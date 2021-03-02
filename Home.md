@@ -1,1 +1,1 @@
-![emotivated logo](https://imgur.com/a/AL8rVK7)
+![emotivated logo](https://i.imgur.com/FeElVQM.png)
