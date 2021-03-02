@@ -41,26 +41,36 @@
 
  ### I want to be able to ask an anonymous question.
  > So that I can vent my frustrations, or seek advice on an issue in private confidence.
+  * Users will be assigned an automatic psuedoname when they create a topic. 
+  * Users will be able to write a set amount in their topic, encouraging more conversation between them and their responders. 
 
  ### I want to be able to have a conversation with a stranger on my topic.
  > So that I am able to resolve a frustration, or just make a connection with another person.
+  * Users will automatically have a conversation started with someone who has 'picked up' their topic.
 
  ### I want to be able to terminate the conversation at my discretion.
  > So that I have peace of mind that I can disconnect from toxic personalities or unhelpful persons.
+  * Users will be able to click a button that will terminate a conversation immediately. 
 
  ### I want to be able to give thanks to someone who I have had a conversation with.
  > So that I may reward them for staying positive and helping me. 
+  * At the conclusion of a conversation, the topic starter may reward their conversation partner with a kudos.
+  * Getting a Kudos also means getting a new sticker added to your collection.
 
  ### I want to be able to post the entire contents of my conversation into a public record.
  > So that others can view them and perhaps find some encouragement within.
+  * At the conclusion of a conversation, the topic starter may post the contents of their conversation into a public viewable page.
 
 ## As a Topic Responder
 
  ### I want to be able to terminate the conversation at my discretion.
  > So that I have peace of mind that I can disconnect from toxic personalities or overly negative persons.
+  * Users will be able to click a button that will terminate a conversation immediately. 
 
  ### I want to be able to accrue some karma-like points called Kudos. 
  > So that I have positive reinforcement on remaining positive and helping others with their issues.
+  * Users will be given a reward point called Kudos, after helping someone else with an issue.
 
  ### I want to receive trophy-like rewards called Stickers.
  > So that I can show them off on my profile, and change my own profile picture to one of them.
+  * Users will be able to collect stickers, which are openmoji icons, and may choose one of them to be their user profile picture.
