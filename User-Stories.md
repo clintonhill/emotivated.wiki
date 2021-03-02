@@ -1,7 +1,7 @@
 ## As a Visitor
 
  ### I want to be given an overview of the site and its features.
-  #### So that I know if I want to join the site and either start my own topic, or answer someone elses.
+  ##### So that I know if I want to join the site and either start my own topic, or answer someone elses.
 
 
  ### I want to be able to sign up for an account.
