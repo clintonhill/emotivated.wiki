@@ -1,1 +1,1 @@
-Welcome to the emotivated wiki!
+![emotivated logo](https://imgur.com/a/AL8rVK7)
